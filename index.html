@@ -69,9 +69,15 @@
               background:color-mix(in srgb, var(--accent) 14%, transparent); }
   .card h3 { font-size:1.06rem; margin:12px 0 6px; line-height:1.5; }
   .card p { margin:0; color:var(--mute); font-size:.94rem; }
-  .card .tag { display:inline-block; font-size:.72rem; font-weight:700; color:var(--accent2); margin-left:6px; vertical-align:2px; }
+  .tag { display:inline-block; font-size:.72rem; font-weight:700; color:var(--accent2); margin-left:6px; vertical-align:2px; }
   .codes { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:28px 0 0; padding:0; list-style:none; }
   .codes li { font-family:Menlo, ui-monospace, monospace; font-size:.85rem; background:var(--code); color:var(--codetext); border-radius:8px; padding:4px 12px; }
+  /* 用紙の差し替え */
+  .sheets { display:grid; grid-template-columns:repeat(auto-fill, minmax(230px, 1fr)); gap:12px; margin:0 0 12px; padding:0; list-style:none; }
+  .sheets li { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:12px 16px; font-size:.92rem; color:var(--mute); line-height:1.6; }
+  .sheets li.add { border-left-color:var(--accent2); }
+  .sheets b { display:block; color:var(--text); font-size:1rem; letter-spacing:.04em; }
+  .sheets-label { font-weight:700; margin:28px 0 10px; }
   /* 画面 */
   .gallery { display:grid; grid-auto-flow:column; grid-auto-columns:min(82%, 720px); gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; padding:4px 4px 16px; }
   .gallery figure { margin:0; scroll-snap-align:center; }
@@ -191,7 +197,7 @@
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#"><img src="img/icon.png" alt="" width="28" height="28">Tecola</a>
-  <nav aria-label="ページ内の移動"><a href="#features">特長</a><a href="#paper">用紙のデザイン</a><a href="#screens">画面</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a></nav>
+  <nav aria-label="ページ内の移動"><a href="#pages">用紙の差し替え</a><a href="#features">特長</a><a href="#paper">用紙のデザイン</a><a href="#screens">画面</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a></nav>
 </div></header>
 
 <main>
@@ -204,9 +210,47 @@
   <ul class="chips"><li>iPhone</li><li>iPad</li><li>Mac</li><li>一度の購入で全部の端末に</li><li>データの収集なし</li></ul>
   <div class="btns">
     <a class="btn primary" href="https://apps.apple.com/jp/app/id6793530289">App Store で見る</a>
-    <a class="btn ghost" href="#features">できることを見る</a>
+    <a class="btn ghost" href="#pages">用紙の差し替えを見る</a>
   </div>
   <figure class="shot-hero" style="margin-left:auto;margin-right:auto;"><img src="img/hero-phone2.jpg" alt="オフィスのデスクで、手に持ったスマホの Tecola の週の予定を見ているところ" width="1600" height="1000"></figure>
+</div></section>
+
+<section class="block" id="pages"><div class="wrap">
+  <span class="eyebrow">REARRANGE</span>
+  <h2>用紙を差し替えて、自分だけの手帳に<span class="tag">1.2 から</span></h2>
+  <p class="intro">システム手帳のいちばんの楽しみは、好きな用紙を選んで綴じること。Tecola でも、使う用紙だけを、好きな順番で綴じられます。</p>
+  <div class="grid">
+    <div class="card"><span class="ic" aria-hidden="true">📑</span><h3>使う用紙だけを綴じる</h3><p>タブの右端の歯車を押すと、用紙の一覧が開きます。スイッチで出したりしまったり。使わない用紙は手帳から外せます。</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">↕️</span><h3>並び順も思いのまま</h3><p>右側の3本線をつまんで動かすだけ。よく使う用紙を先頭に置けます。</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🗂️</span><h3>予定はそのまま</h3><p>カレンダーの用紙は、同じ予定を違う形で見せるもの。差し替えても、予定やタスクは消えません。</p></div>
+  </div>
+  <p class="sheets-label">はじめから綴じてある用紙</p>
+  <ul class="sheets">
+    <li><b>WEEKLY</b>1週間の見開き</li>
+    <li><b>MONTHLY</b>1か月を見渡す</li>
+    <li><b>TASKS</b>やることを仕分ける</li>
+    <li><b>IDEA</b>思いつきを書きとめる</li>
+  </ul>
+  <p class="sheets-label">「追加用紙」で増える用紙</p>
+  <ul class="sheets">
+    <li class="add"><b>WEEKLY2</b>土日の欄を大きく。週末の予定が多い方に</li>
+    <li class="add"><b>WEEKLY3</b>時間の目盛りに沿って並ぶ。空き時間がひと目で</li>
+    <li class="add"><b>DAILY</b>1日1ページ。今日だけに集中</li>
+    <li class="add"><b>YEARLY</b>1年を1枚で見渡す。連休や出張の計画に</li>
+  </ul>
+  <p class="intro" style="margin-top:20px;">「追加用紙」は、アプリの中で購入できる買い切りです。一度の購入で、今後追加する用紙も使えます。用紙を外す・並べ替えるのは、購入しなくても使えます。</p>
+  <p class="gallery-label">iPhone</p>
+  <div class="gallery phone">
+    <figure><img src="img/iphone-06.jpg" alt="用紙の一覧で、使う用紙を選んでいる画面" width="600" height="1300" loading="lazy"><figcaption>用紙の差し替え</figcaption></figure>
+    <figure><img src="img/iphone-07.jpg" alt="時間の目盛りに沿って1週間の予定が並ぶ画面" width="600" height="1300" loading="lazy"><figcaption>WEEKLY3（追加用紙）</figcaption></figure>
+    <figure><img src="img/iphone-08.jpg" alt="1年分の終日の予定が並ぶ画面" width="600" height="1300" loading="lazy"><figcaption>YEARLY（追加用紙）</figcaption></figure>
+    <figure><img src="img/iphone-09.jpg" alt="1日の予定を1ページで見る画面" width="600" height="1300" loading="lazy"><figcaption>DAILY（追加用紙）</figcaption></figure>
+  </div>
+  <p class="gallery-label">iPad</p>
+  <div class="gallery">
+    <figure><img src="img/ipad-04.jpg" alt="1年分の予定を見開きで見渡す画面" width="1200" height="900" loading="lazy"><figcaption>YEARLY の見開き（追加用紙）</figcaption></figure>
+    <figure><img src="img/ipad-05.jpg" alt="時間の目盛りに沿って1週間の予定が並ぶ見開きの画面" width="1200" height="900" loading="lazy"><figcaption>WEEKLY3（追加用紙）</figcaption></figure>
+  </div>
 </div></section>
 
 <section class="block alt" id="features"><div class="wrap">
@@ -217,7 +261,7 @@
     <div class="card"><span class="ic" aria-hidden="true">📖</span><h3>週間ページと月間ページ</h3><p>iPad は手帳の見開き、iPhone は1週間の一覧。スワイプで前週・次週へ。月間ページから日付を押すと、その週へ飛べます。</p></div>
     <div class="card"><span class="ic" aria-hidden="true">🗓️</span><h3>日付の欄はまるで手帳</h3><p>六曜、「今日は何の日」、名前つきの祝日。土日祝は紙の色も変わり、今日のページには赤いしおりのリボン。</p></div>
     <div class="card"><span class="ic" aria-hidden="true">🌤️</span><h3>出張先の天気に自動で切り替え</h3><p>ふだんは自宅の天気。予定の題名に「出張」と地名があれば、その日だけ出張先の天気に変わります。</p></div>
-    <div class="card"><span class="ic" aria-hidden="true">✅</span><h3>Google タスクと連携（任意）</h3><p>ログインすると、タスクを期限日の欄に表示。チェックで完了、押して編集。ログインしなくてもカレンダーの機能はすべて使えます。</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">✅</span><h3>タスクは iCloud か Google タスクに保存<span class="tag">1.2 から</span></h3><p>保存先を選べます。iCloud ならログインの手間なく iPhone と iPad で同じ内容に。期限のあるタスクは週間ページのその日の欄にも並び、チェックで完了、押して編集できます。</p></div>
     <div class="card"><span class="ic" aria-hidden="true">🎨</span><h3>カバーと用紙を選べる</h3><p>カバー4色、用紙6色、紙に入るイラストは月替わりのセットも。<a href="#paper">用紙のデザインを見る</a></p></div>
     <div class="card"><span class="ic" aria-hidden="true">📱</span><h3>ホーム画面のウィジェット</h3><p>「今日」または「今日と明日」の予定・タスク・六曜・天気を表示できます。</p></div>
   </div>
@@ -341,7 +385,8 @@
   <h2>よくある質問</h2>
   <div class="faq">
     <details><summary>予定が表示されません。</summary><div class="a"><p>カレンダーへのアクセス許可が必要です。iOSの「設定」→「アプリ」→「Tecola」→「カレンダー」で「フルアクセス」を許可してください。表示するカレンダーはアプリ内の⚙️設定画面で選択できます。</p></div></details>
-    <details><summary>Googleアカウントは必要ですか？</summary><div class="a"><p>不要です。Googleタスク連携は任意機能で、利用する場合のみ設定画面からログインします。</p></div></details>
+    <details><summary>「追加用紙」とは何ですか？<span class="tag">1.2 から</span></summary><div class="a"><p>土日の欄を大きくした WEEKLY2、時間の目盛りに沿って予定が並ぶ WEEKLY3、1日1ページの DAILY、1年を1枚で見渡す YEARLY などを手帳に綴じられるようになる、買い切りの追加です。タブの右端の歯車（用紙の差し替え）から購入できます。一度の購入で、今後追加する用紙も使えます。購入しなくても、WEEKLY・MONTHLY・TASKS・IDEA と、そのほかの機能はすべて使えます。</p><p>機種変更などで使えなくなったときは、同じ画面の「購入を復元」を押してください。</p></div></details>
+    <details><summary>Googleアカウントは必要ですか？</summary><div class="a"><p>不要です。タスクとメモは、iCloud に保存して iPhone と iPad で同じ内容を見られます（Googleアカウントでのログインは要りません）<span class="tag">1.2 から</span>。Googleタスクに保存したい場合だけ、設定画面からログインします。保存先は設定画面で選べます。</p></div></details>
     <details><summary>Googleタスクのログインで「このアプリは Google で確認されていません」と出ます。</summary><div class="a"><p>Tecola が Google の確認をまだ受けていないために出る画面です。次の順に進むとログインできます。<br>
   1. 左下の「詳細」を押します（右の青い「安全なページに戻る」を押すと、ログインをやめて戻ります）<br>
   2. 画面の下に出る「Tecola（安全ではないページ）に移動」を押します<br>
