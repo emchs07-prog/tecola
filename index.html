@@ -306,7 +306,7 @@
   const SIZE={small:['極小',.5],medium:['小',1],large:['中',2],xlarge:['大',4]};
   const SINGLE=['cat','dog','music'];
   const st={paper:'classic',cover:'classic',motif:'flower',month:8,density:'one',size:'medium',dark:false,view:'week'};
-  const days=[['8/3','月','先勝',[['09:30','週次ミーティング'],['19:00','ジム']]],['8/4','火','友引',[['10:00','A社と打ち合わせ']]],['8/5','水','先負',[['終日','大阪出張'],['13:00','現地打ち合わせ']]],['8/6','木','仏滅',[['10:00','提案書レビュー']]],['8/7','金','大安',[['09:00','月次報告会'],['19:30','同期と食事']]],['8/8','土','赤口',[['10:00','ヨガ教室']]],['8/9','日','先勝',[['10:00','買い物']]]];
+  const days=[['8/3','月','友引',[['09:30','週次ミーティング'],['19:00','ジム']]],['8/4','火','先負',[['10:00','A社と打ち合わせ']]],['8/5','水','仏滅',[['終日','大阪出張'],['13:00','現地打ち合わせ']]],['8/6','木','大安',[['10:00','提案書レビュー']]],['8/7','金','赤口',[['09:00','月次報告会'],['19:30','同期と食事']]],['8/8','土','先勝',[['10:00','ヨガ教室']]],['8/9','日','友引',[['10:00','買い物']]]];
   const $=id=>document.getElementById(id);
   function chips(el,obj,key,label,dot){el.innerHTML='';for(const k in obj){const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',st[key]===k);if(dot){const d=document.createElement('span');d.className='dot';d.style.background=dot(k);b.appendChild(d);}b.appendChild(document.createTextNode(label(k)));b.onclick=()=>{st[key]=k;render();};el.appendChild(b);}}
   function img(){if(st.motif==='none')return null;return 'img/motif/'+(SINGLE.includes(st.motif)?st.motif:st.motif+'_'+String(st.month).padStart(2,'0'))+'.png';}
